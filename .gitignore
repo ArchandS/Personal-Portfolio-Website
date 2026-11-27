@@ -1,0 +1,17 @@
+# Dependencies (NEVER upload to GitHub or Vercel)
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# SQLite temporary journal files
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+.vercel/

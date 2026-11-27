@@ -1,0 +1,27 @@
+{
+  "name": "archand-portfolio",
+  "version": "1.0.0",
+  "description": "Full-Stack Personal Portfolio Website for Archand S (AI & ML Engineer)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "machine-learning",
+    "full-stack",
+    "express",
+    "sqlite",
+    "mysql",
+    "postgresql",
+    "mongodb"
+  ],
+  "author": "Archand S",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}

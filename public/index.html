@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archand S | AI & Machine Learning Portfolio</title>
+  <meta name="description" content="Portfolio of Archand S - B.Tech in Artificial Intelligence (Quantum Technologies), PyTorch, Time-Series Forecasting, Audio Classification, Neural ODEs." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background glow effects -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar container">
+      <a href="#hero" class="brand">
+        <span class="brand-code">&lt;</span>Archand<span class="brand-highlight">.S</span><span class="brand-code">/&gt;</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#research" class="nav-item">Research</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#contact" class="nav-item nav-btn">Get in Touch</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>B.Tech Artificial Intelligence (Quantum Technologies) • Amrita University</span>
+      </div>
+
+      <h1 class="hero-title">
+        Pioneering <span class="gradient-text">Machine Learning</span>, Time-Series & Deep Neural Architectures
+      </h1>
+
+      <p class="hero-subtitle">
+        I am <strong>Archand S</strong>, an AI researcher & developer specializing in PyTorch, Continuous-Depth Neural ODEs, Ensemble Audio Models, and Edge AI fault detection.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+          Explore Projects
+        </a>
+        <a href="#research" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Research & Papers
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Quick Stats Counter Strip -->
+      <div class="stats-strip" id="statsStrip">
+        <div class="stat-card">
+          <span class="stat-number" id="statProjects">5+</span>
+          <span class="stat-label">Core AI Projects</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">630K+</span>
+          <span class="stat-label">SCADA & PV Rows Modeled</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">6,898</span>
+          <span class="stat-label">Breathing Cycles Classified</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Elsevier Journal Paper (Under Review)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">PROFILE & BACKGROUND</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card profile-bio-card">
+          <div class="bio-header">
+            <div class="avatar-circle">
+              <span class="avatar-initials">AS</span>
+            </div>
+            <div>
+              <h3 class="bio-name">Archand S</h3>
+              <p class="bio-role">Undergraduate AI Researcher & Engineer</p>
+              <div class="bio-location">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Tirupur / Coimbatore, Tamil Nadu
+              </div>
+            </div>
+          </div>
+
+          <p class="bio-text" id="bioText">
+            Motivated B.Tech AI (Quantum Technologies) undergraduate with a strong foundation in programming and machine learning, seeking opportunities to contribute to innovative projects and gain practical experience in real-world AI applications.
+          </p>
+
+          <div class="strengths-wrapper">
+            <span class="strength-tag">⚡ Quick Learner</span>
+            <span class="strength-tag">🧩 Problem Solving</span>
+            <span class="strength-tag">🔬 Analytical Thinking</span>
+            <span class="strength-tag">🤖 Deep AI Interest</span>
+          </div>
+
+          <div class="bio-contacts">
+            <a href="mailto:archands3366@gmail.com" class="bio-contact-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              archands3366@gmail.com
+            </a>
+            <a href="https://github.com/ArchandS" target="_blank" rel="noopener" class="bio-contact-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              github.com/ArchandS
+            </a>
+            <a href="https://linkedin.com/in/archand-s-b3092a3b6" target="_blank" rel="noopener" class="bio-contact-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              linkedin.com/in/archand-s-b3092a3b6
+            </a>
+          </div>
+        </div>
+
+        <div class="about-card education-mini-card">
+          <h3 class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            Academic Journey
+          </h3>
+          <div class="timeline" id="educationTimeline">
+            <!-- Injected via JavaScript from API -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">TECHNICAL CAPABILITIES</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-description">A deep-dive into the languages, deep learning frameworks, and engineering tools I leverage for research and production pipelines.</p>
+      </div>
+
+      <div class="skills-filter-tabs">
+        <button class="filter-btn active" data-category="all">All Skills</button>
+        <button class="filter-btn" data-category="ai">AI / Deep Learning</button>
+        <button class="filter-btn" data-category="frameworks">Frameworks & Libraries</button>
+        <button class="filter-btn" data-category="languages">Languages</button>
+        <button class="filter-btn" data-category="tools">Tools & DevOps</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Database-Driven) -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header-flex">
+        <div>
+          <span class="section-kicker">DATABASE DRIVEN SHOWCASE</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-description">All project records are queried live from the backend API and persisted in the database.</p>
+        </div>
+        <div class="header-action-group">
+          <button class="btn btn-sm btn-outline" id="btnOpenNewProjectModal">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            Add Project
+          </button>
+          <div class="db-badge">
+            <span class="status-indicator"></span>
+            <span>REST API + DB Connected</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="project-filters" id="projectFilters">
+        <button class="proj-filter-btn active" data-filter="All">All Projects</button>
+        <button class="proj-filter-btn" data-filter="Time-Series & Forecasting">Time-Series</button>
+        <button class="proj-filter-btn" data-filter="Audio & Deep Learning">Audio & DL</button>
+        <button class="proj-filter-btn" data-filter="Neural ODEs & Optimization">Neural ODEs</button>
+        <button class="proj-filter-btn" data-filter="Signal Processing & ML">Signal Processing</button>
+        <button class="proj-filter-btn" data-filter="Algorithms & Optimization">Algorithms</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Querying projects from database...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Publications Section -->
+  <section id="research" class="section research-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">ACADEMIC RIGOR</span>
+        <h2 class="section-title">Research & Publications</h2>
+        <p class="section-description">Peer-reviewed and submitted journal publications bridging machine learning theory and edge device deployment.</p>
+      </div>
+
+      <div class="publication-cards-wrapper" id="publicationCardsWrapper">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Loading publication records...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">CONNECT & COLLABORATE</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-description">Interested in collaborating on research, machine learning projects, or discussing opportunities? Send me a direct message.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card">
+          <h3 class="card-title">Contact Channels</h3>
+          <p class="contact-lead">Feel free to reach out directly via email, phone, or connect on LinkedIn and GitHub.</p>
+
+          <div class="contact-channel-list">
+            <a href="mailto:archands3366@gmail.com" class="channel-item">
+              <div class="channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="channel-label">Email</span>
+                <span class="channel-value">archands3366@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+919443255478" class="channel-item">
+              <div class="channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="channel-label">Phone</span>
+                <span class="channel-value">+91 9443255478</span>
+              </div>
+            </a>
+
+            <div class="channel-item">
+              <div class="channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="channel-label">Location</span>
+                <span class="channel-value">Tirupur & Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="database-status-box">
+            <h4>Backend & Database Details</h4>
+            <div class="spec-row"><span>Framework:</span> <strong>Node.js / Express.js</strong></div>
+            <div class="spec-row"><span>Active Database:</span> <strong>SQLite (node:sqlite WAL)</strong></div>
+            <div class="spec-row"><span>Supported Schemas:</span> <strong>MySQL, PostgreSQL, MongoDB</strong></div>
+            <div class="spec-row"><span>REST Endpoints:</span> <strong>/api/projects, /api/contact, /api/stats</strong></div>
+          </div>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="contact-form-card">
+          <h3 class="card-title">Send a Message</h3>
+          <p class="form-desc">Messages submitted here are saved directly to the database via <code>POST /api/contact</code>.</p>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="contactName">Your Name *</label>
+              <input type="text" id="contactName" name="name" required placeholder="Dr. John Doe / Recruiter" />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Your Email *</label>
+              <input type="email" id="contactEmail" name="email" required placeholder="john.doe@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Project Collaboration / Internship Opportunity" />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message *</label>
+              <textarea id="contactMessage" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="btnSubmitContact">
+              <span id="btnSubmitText">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+
+          <div class="form-alert" id="formAlert"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category" id="modalCategory">Category</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button class="modal-close" id="modalCloseBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <div class="meta-tag" id="modalYear">2026</div>
+          <div class="meta-metrics" id="modalMetrics">Metrics</div>
+        </div>
+        <p class="modal-summary" id="modalSummary">Summary description</p>
+        
+        <h4 class="modal-section-heading">Key Implementation & Highlights</h4>
+        <ul class="modal-bullets" id="modalBullets">
+          <!-- Injected via JS -->
+        </ul>
+
+        <h4 class="modal-section-heading">Tech Stack & Tools</h4>
+        <div class="modal-tech-stack" id="modalTechStack">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" id="modalGithubLink" target="_blank" rel="noopener" class="btn btn-sm btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          View on GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Create Project Modal (CRUD Demo for Evaluators/User) -->
+  <div class="modal-backdrop" id="newProjectModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category">Database Administration</span>
+          <h3 class="modal-title">Add New Project to Database</h3>
+        </div>
+        <button class="modal-close" id="newProjectCloseBtn">&times;</button>
+      </div>
+      <form id="newProjectForm">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="newTitle">Project Title *</label>
+            <input type="text" id="newTitle" required placeholder="e.g., Quantum Graph Neural Network" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="newCategory">Category *</label>
+              <select id="newCategory" required>
+                <option value="Time-Series & Forecasting">Time-Series & Forecasting</option>
+                <option value="Audio & Deep Learning">Audio & Deep Learning</option>
+                <option value="Neural ODEs & Optimization">Neural ODEs & Optimization</option>
+                <option value="Signal Processing & ML">Signal Processing & ML</option>
+                <option value="Algorithms & Optimization">Algorithms & Optimization</option>
+                <option value="Edge AI & Robotics">Edge AI & Robotics</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="newYear">Year *</label>
+              <input type="text" id="newYear" value="2026" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="newSummary">Short Summary *</label>
+            <textarea id="newSummary" rows="2" required placeholder="Brief description of the project goal and approach"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="newDetails">Bullet Points (one per line)</label>
+            <textarea id="newDetails" rows="3" placeholder="Engineered custom loss function&#10;Trained on GPU cluster&#10;Achieved 95% accuracy"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="newTech">Tech Stack (comma separated) *</label>
+            <input type="text" id="newTech" required placeholder="Python, PyTorch, CUDA, FastAPI" />
+          </div>
+          <div class="form-group">
+            <label for="newMetrics">Key Metrics / Results</label>
+            <input type="text" id="newMetrics" placeholder="Accuracy: 94.2% | Latency: 12ms" />
+          </div>
+          <div class="form-group">
+            <label for="newGithub">GitHub URL</label>
+            <input type="url" id="newGithub" placeholder="https://github.com/ArchandS/my-project" />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="btnCancelNewProject">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btnSaveNewProject">Save to Database</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <span class="brand-code">&lt;</span>Archand<span class="brand-highlight">.S</span><span class="brand-code">/&gt;</span>
+        <p class="footer-copy">Crafted for AI Engineering & Research • Full-Stack Portfolio with SQLite, MySQL & PostgreSQL support.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-socials">
+          <a href="https://github.com/ArchandS" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://linkedin.com/in/archand-s-b3092a3b6" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:archands3366@gmail.com" aria-label="Email">Email</a>
+        </div>
+        <p class="footer-note">Amrita Vishwa Vidyapeetham • 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
